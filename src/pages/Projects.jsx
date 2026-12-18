@@ -62,21 +62,21 @@ const projects = [
       { label: "View code", href: "https://github.com/virginiaceccatelli/speechJBB" },
     ],
   },
-  {
-    num: "04",
-    title: "VoxSumm: Multilingual Spoken-News Summarization and Translation",
-    short: "VoxSumm",
-    status: "Under review at NAACL · 2026",
-    role: "Co-author",
-    tags: ["Speech", "Multilingual NLP", "Summarization", "Translation"],
-    body: [
-      "VoxSumm introduces joint speech summarization and translation (JSumT) for low-resource languages: generating a concise, faithful summary in a target language directly from a long spoken document in a source language. It is the first multilingual and cross-lingual benchmark for this task, pairing 10,045 BBC news articles and summaries across 24 low-resource languages with approximately 703 hours of speech.",
-      "Evaluations of representative speech-language models reveal substantial variation across models and generation settings: Gemini 3.1 Pro is the most consistent, summarization into English generally outperforms generation into non-English languages, and translating a full document before summarizing compounds instruction-following failures. Co-authored with Yejin Jeon, Marie Maltais, Min Ma, and David Ifeoluwa Adelani.",
-    ],
-    links: [
-      { label: "Read paper", href: "https://arxiv.org/abs/2608.10359" },
-    ],
-  },
+//  {
+//    num: "04",
+//    title: "VoxSumm: Multilingual Spoken-News Summarization and Translation",
+//    short: "VoxSumm",
+//    status: "Under review at NAACL · 2026",
+//    role: "Co-author",
+//    tags: ["Speech", "Multilingual NLP", "Summarization", "Translation"],
+//    body: [
+//      "VoxSumm introduces joint speech summarization and translation (JSumT) for low-resource languages: generating a concise, faithful summary in a target language directly from a long spoken document in a source language. It is the first multilingual and cross-lingual benchmark for this task, pairing 10,045 BBC news articles and summaries across 24 low-resource languages with approximately 703 hours of speech.",
+//      "Evaluations of representative speech-language models reveal substantial variation across models and generation settings: Gemini 3.1 Pro is the most consistent, summarization into English generally outperforms generation into non-English languages, and translating a full document before summarizing compounds instruction-following failures. Co-authored with Yejin Jeon, Marie Maltais, Min Ma, and David Ifeoluwa Adelani.",
+//    ],
+//    links: [
+//      { label: "Read paper", href: "https://arxiv.org/abs/2608.10359" },
+//    ],
+//  },
   {
     num: "05",
     title: "Robotic Ground Segmentation & Motion Decision",
@@ -147,8 +147,7 @@ export default function Projects() {
   return (
     <div>
       <PageHeader
-        label="Selected Work"
-        title="Works"
+        title="Selected Works"
         size="clamp(2.4rem, 8vw, 7rem)"
       />
 
