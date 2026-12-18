@@ -16,7 +16,7 @@ const projects = [
     num: "01",
     title: "U-Space: Uncovering When and Why Uncertainty Arises in Language Models",
     short: "U-Space",
-    status: "Under Review at ICLR · UCL S2Lab · 2026",
+    status: "ICLR 2027 · UCL S2Lab",
     role: "Co-author",
     tags: ["Mechanistic Interpretability", "Uncertainty Quantification", "Reasoning Models", "Activation Steering"],
     body: [
